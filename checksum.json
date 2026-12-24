@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-21T15:34:46.377033+00:00",
-  "file_count": 627,
-  "ciphertext_sha256": "f14d79774c1387e08d72d6f75e044f97d3b85f700ea2b8fd37a84f8410920d4a",
-  "ciphertext_bytes": 3885607,
+  "generated_at_utc": "2026-12-24T15:34:36.252113+00:00",
+  "file_count": 648,
+  "ciphertext_sha256": "549b881243278d7818a28774c8696c3b07126148e70410bbface7f2afb619cf6",
+  "ciphertext_bytes": 3999629,
   "encryption": "GPG symmetric AES256, armored"
 }
